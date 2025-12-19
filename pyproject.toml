@@ -1,0 +1,28 @@
+[project]
+name = "voice-agent"
+version = "0.1.0"
+description = "Construindo um Agent de Voz com MCP"
+readme = "README.md"
+authors = [
+    { name = "EddyGiusepe", email = "eddychirinos.unac@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "livekit-agents>=0.12.0",
+    "livekit-plugins-silero>=0.7.0",
+    "livekit-plugins-assemblyai>=0.2.0",
+    "livekit-plugins-openai>=0.10.0",
+    "pydantic-ai[mcp]>=0.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "pdbp>=1.6.1",
+    "ruff>=0.9.3",
+]
+
+[tool.ruff]
+extend = "ruff.toml"
